@@ -126,6 +126,7 @@ Let's say that I want to translate the game in German, then I must proceed as fo
             `,
             THANKS: `
             ... //And here
+            `
         }
     };
 
