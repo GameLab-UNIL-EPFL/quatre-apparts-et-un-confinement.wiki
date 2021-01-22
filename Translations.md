@@ -60,7 +60,7 @@ Let's say that I want to translate the game in German, then I must proceed as fo
         }
     }
 ```  
-- Translate the core text into german, by adding new `'de'` fields to the core text objects:  
+- Translate the core text into German, by adding new `'de'` fields to the core text objects:  
 ```javascript  
     //In buildingScene.js
     const MenuText = {
@@ -131,10 +131,10 @@ Let's say that I want to translate the game in German, then I must proceed as fo
     };
 
 ```  
-- Finally translate the dialog to german by:  
+- Finally translate the dialog to German by:  
     - Duplicating the `fr` folder and renaming it to `de`.  
     - Translating all of the `name` and `text` fields of every json file inside of `de`.  
        
-Once all of this is done don't forget to test out the game locally by runnign `npm run-script dev` in the source folder and checking that the game never crashed during a play through in german, if it does it probably means that you changed a field that you weren't supposed to. If all of that works, you can hapily open a `PR` entitled "<_language_> Translation" and request a review from anyone in the organization.  
+Once all of this is done don't forget to test out the game locally by running `npm run-script dev` in the source folder and checking that the game never crashes during a play through in German, if it does it probably means that you changed a field that you weren't supposed to. If all of that works, you can happily open a `PR` entitled "<_language_> Translation" and request a review from anyone in the organization.  
   
 Congratulations you've just contributed to making this game accessible to more people!  
